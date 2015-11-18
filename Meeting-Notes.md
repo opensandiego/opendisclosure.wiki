@@ -1,1 +1,1 @@
-Meeting notes can be found here: [Google Docs](https://docs.google.com/document/d/11xji54-RiszyFBQnSBOI5Ylmzn2vC9glwAoU6A8CM_0/edit#)
+OpenOakland meeting notes can be found here: [Google Docs](https://docs.google.com/document/d/11xji54-RiszyFBQnSBOI5Ylmzn2vC9glwAoU6A8CM_0/edit#)
