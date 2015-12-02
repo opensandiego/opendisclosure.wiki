@@ -7,6 +7,14 @@ Project that inspires us: [Oakland's OpenDisclosure.io](http://opendisclosure.io
 * Make the API consistent with previous work/standards (e.g. [OpenFEC](https://github.com/18F/openFEC))
 * Build a front-end interface that is focus on giving access to relevant facts via meaningful visualizations and excludes any political content (such as promotional text or photos).
 
+### Team
+
+Andrell Bower (@andrell81) - Co-leader
+Ben Cipollini (@bcipolli) - Co-leader
+Jerry Hall (@jerryhall) - Research & data discovery
+Maksim Pecherskiy (@MrMaksimize) - Software architecture & guidance
+Xavier Leonard (@merelyanode) - Overall guidance
+
 ### Helpful Links
 
 * [Data Dictionary](https://data.sfgov.org/City-Management-and-Ethics/Campaign-Finance-Data-Key/wygs-cc76)
