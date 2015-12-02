@@ -12,6 +12,7 @@ Project that inspires us: [Oakland's OpenDisclosure.io](http://opendisclosure.io
 * [Data Dictionary](https://data.sfgov.org/City-Management-and-Ethics/Campaign-Finance-Data-Key/wygs-cc76)
 * [OpenFEC](https://github.com/18F/openFEC)
 * [California Civic Data Coalition](https://github.com/california-civic-data-coalition/django-calaccess-raw-data) - state-wide access to data
+* [Campaign Docs Web Retrieval](https://www.southtechhosting.com/sandiegocounty/campaigndocswebretrieval/)
 
 ### To-do
 
