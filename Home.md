@@ -9,11 +9,11 @@ Project that inspires us: [Oakland's OpenDisclosure.io](http://opendisclosure.io
 
 ### Team
 
-Andrell Bower (@andrell81) - Co-leader
-Ben Cipollini (@bcipolli) - Co-leader
-Jerry Hall (@jerryhall) - Research & data discovery
-Maksim Pecherskiy (@MrMaksimize) - Software architecture & guidance
-Xavier Leonard (@merelyanode) - Overall guidance
+* [Andrell Bower](https://github.com/andrell81) - Co-leader
+* [Ben Cipollini](https://github.com/bcipolli) - Co-leader
+* [Jerry Hall](https://github.com/jerryhall) - Research & data discovery
+* [Maksim Pecherskiy](https://github.com/MrMaksimize) - Software architecture & guidance
+* [Xavier Leonard](https://github.com/merelyanode) - Overall guidance
 
 ### Helpful Links
 
@@ -25,10 +25,10 @@ Xavier Leonard (@merelyanode) - Overall guidance
 ### To-do
 
 2015/12/01:
-* [@andrell8] Follow-up with [Stacey Fulhorst](http://www.sandiegouniontribune.com/news/2015/jul/15/director-concerned-over-pick-for-ethics-agency/) re: NetFile API (get it changed & documented)
-* [@andrell81] Get in on the caciviclab Slack channel 
+* [@andrell81](https://github.com/andrell81) Follow-up with [Stacey Fulhorst](http://www.sandiegouniontribune.com/news/2015/jul/15/director-concerned-over-pick-for-ethics-agency/) re: NetFile API (get it changed & documented)
+* [@andrell81](https://github.com/andrell81) Get in on the caciviclab Slack channel 
 
 ### Done
 
 2015/12/01
-* [@bcipolli] Add ourselves to the [caciviclab website](https://github.com/caciviclab/caciviclab.github.io)
+* [@bcipolli](https://github.com/bcipolli) Add ourselves to the [caciviclab website](https://github.com/caciviclab/caciviclab.github.io)
