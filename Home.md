@@ -11,9 +11,15 @@ Project that inspires us: [Oakland's OpenDisclosure.io](http://opendisclosure.io
 
 * [Data Dictionary](https://data.sfgov.org/City-Management-and-Ethics/Campaign-Finance-Data-Key/wygs-cc76)
 * [OpenFEC](https://github.com/18F/openFEC)
+* [California Civic Data Coalition](https://github.com/california-civic-data-coalition/django-calaccess-raw-data) - state-wide access to data
 
 ### To-do
 
+2015/12/01:
 * [@andrell8] Follow-up with [Stacey Fulhorst](http://www.sandiegouniontribune.com/news/2015/jul/15/director-concerned-over-pick-for-ethics-agency/) re: NetFile API (get it changed & documented)
 * [@andrell81] Get in on the caciviclab Slack channel 
+
+### Done
+
+2015/12/01
 * [@bcipolli] Add ourselves to the [caciviclab website](https://github.com/caciviclab/caciviclab.github.io)
