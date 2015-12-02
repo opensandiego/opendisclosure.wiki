@@ -14,6 +14,6 @@ Project that inspires us: [Oakland's OpenDisclosure.io](http://opendisclosure.io
 
 ### To-do
 
-* [@andrell8] Follow-up with Stacie re: NetFile API (get it changed & documented)
+* [@andrell8] Follow-up with [Stacey Fulhorst](http://www.sandiegouniontribune.com/news/2015/jul/15/director-concerned-over-pick-for-ethics-agency/) re: NetFile API (get it changed & documented)
 * [@andrell81] Get in on the caciviclab Slack channel 
 * [@bcipolli] Add ourselves to the [caciviclab website](https://github.com/caciviclab/caciviclab.github.io)
