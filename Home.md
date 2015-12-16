@@ -24,11 +24,12 @@ Project that inspires us: [Oakland's OpenDisclosure.io](http://opendisclosure.io
 
 ### To-do
 
-2015/12/01:
-* [@andrell81](https://github.com/andrell81) Follow-up with [Stacey Fulhorst](http://www.sandiegouniontribune.com/news/2015/jul/15/director-concerned-over-pick-for-ethics-agency/) re: NetFile API (get it changed & documented)
-* [@andrell81](https://github.com/andrell81) Get in on the caciviclab Slack channel 
-
+2015/12/15:
+* [@bcipolli] Install (https://github.com/caciviclab/disclosure-backend)[Django disclosure back-end], add San Diego zip codes to the database, see if it works (run management commands)!
+ 
 ### Done
 
 2015/12/01
+* [@andrell81](https://github.com/andrell81) Follow-up with [Stacey Fulhorst](http://www.sandiegouniontribune.com/news/2015/jul/15/director-concerned-over-pick-for-ethics-agency/) re: NetFile API (get it changed & documented)
+* [@andrell81](https://github.com/andrell81) Get in on the caciviclab Slack channel 
 * [@bcipolli](https://github.com/bcipolli) Add ourselves to the [caciviclab website](https://github.com/caciviclab/caciviclab.github.io)
